@@ -1,3 +1,4 @@
+```text
 Renderer Process
 │
 ├── Main Thread
@@ -34,3 +35,4 @@ Renderer Process
 ├── IPC (Inter-Process Communication)
 │
 └── GPU Communication
+```
